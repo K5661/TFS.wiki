@@ -13,10 +13,13 @@ Team Foundation Server (TFS) sekä Visual Studio Team Services (VSTS) on Microso
 * Julkistus hallintaan
 
 
-TFS on nykyisin käytettävissä kahdella eri tavalla: paikallisasennuksella palvelimelle ja on-line tilassa eli pilvessä. Pilven käyttöä suositellaan sen mahdollistaessa päivitysten tapahtuvan automaatisesti ilman käyttäjän tarvetta huolehtia niistä. Tämä vähentää myös paikallisten administraattoreiden tarvetta koska palvelimet ohjelmistoineen ja kone saleineen toimii keskitetysti internetin takana. Keskitetyn hallinnan avulla yritykset säästävät rahaa vähentyneiden henkilöstö ja laitesali kulujen kautta.
+TFS on nykyisin käytettävissä kahdella eri tavalla: paikallisasennuksella palvelimelle ja on-line tilassa eli pilvessä. Pilven käyttöä suositellaan sen mahdollistaessa päivitysten tapahtuvan automaatisesti ilman käyttäjän tarvetta huolehtia niistä. Tämä vähentää myös paikallisten administraattoreiden tarvetta koska palvelimet ohjelmistoineen ja konesaleineen toimii keskitetysti internetin takana. Keskitetyn hallinnan avulla yritykset säästävät rahaa vähentyneiden henkilöstö ja laitesali kulujen kautta.
+
 Pilvipalvelussa toimiva TFS jota siis kutsutaan Visual Studio Team Services (VSTS) on ollut tähän asti ainoastaan Azure palvelussa toimiva mutta viime aikoina Microsoft on avannut mahdollisuuksia pilvipalveluidensa hyödyntämiseen myös muilla kuin Azure platformillaan. Tämä muodostaa uuden mahdollisuuden koodin kehittäjille hyödyntää Microsoftin tuotteita mm Amazon Web Services (AWS) palvelussa. Tämän voisi kuvitella aiheuttavan entistä enemmän liiketoiminnan kasautumista yhteen toimijaan kuten Amazoniin. Erilaiset muutokset liiketoiminta ympäristöissä isojen yritysten osalta pitävät tosin palapelin liikenteessä, eli kaikki ei ole keskittymässä AWS:ään kuten elokuinen ilmoitus Targetilta, yhdeltä Amerikan suurimpiin kuuluvalta vähittäismyynti liikkeeltä, siirtyä pois ASW:stä johtuen Amazonin siirtymisestä retail-kauppaan Whole Foodsin oston jälkeen osoitti. Yksi potentiaalinen hyötyjä on Microsoftin Azure pilvipalvelu jossa VSTS myös sijaitsee edelleen. 
+
 (Microsoft-4, 3.2.2107)
 (CNBC, 31.8.2017.)
+
 TFS:llä koodin hallinta tapahtuu joko Microsoftin Team Foundation Version Control (TFVC) ohjelmiston tai sitten avoimen lähdekoodin Git ohjelmiston avulla. Pääasiallisesti TFS on rakennettu Microsoftin Visual Studio kehitys ympäristön yhteyteen mutta sitä voi toi käyttää muiden ohjelmisto kehitys ympäristöjen (Integrated Development environment – IDE) kanssa. TFS:llä pystytään hallitsemaan koko tuotekehityksen elinkaarta ja se tarjoaa automaatio ja monitorointi työkalun ohjelmiston kehitykseen. Sitä voidaan soveltaa myös laite raudan kehitys hankkeissa josta on tehty pilotti hankkeita mm Microsoftilla. Tuettavista kehitys vaiheista voidaan tunnistaa seuraavat vaiheet:
 •	Integraatio
 •	Testaus
