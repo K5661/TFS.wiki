@@ -22,10 +22,12 @@ Pilvipalvelussa toimiva TFS jota siis kutsutaan Visual Studio Team Services (VST
 (CNBC, 31.8.2017.)
 
 TFS:llä koodin hallinta tapahtuu joko Microsoftin Team Foundation Version Control (TFVC) ohjelmiston tai sitten avoimen lähdekoodin Git ohjelmiston avulla. Pääasiallisesti TFS on rakennettu Microsoftin Visual Studio kehitys ympäristön yhteyteen mutta sitä voi toi käyttää muiden ohjelmisto kehitys ympäristöjen (Integrated Development environment – IDE) kanssa. TFS:llä pystytään hallitsemaan koko tuotekehityksen elinkaarta ja se tarjoaa automaatio ja monitorointi työkalun ohjelmiston kehitykseen. Sitä voidaan soveltaa myös laite raudan kehitys hankkeissa josta on tehty pilotti hankkeita mm Microsoftilla. Tuettavista kehitys vaiheista voidaan tunnistaa seuraavat vaiheet:
-•	Integraatio
-•	Testaus
-•	Julkistus
-•	Infrastruktuurin hallinta
+
+* Integraatio
+* Testaus
+* Julkistus
+* Infrastruktuurin hallinta
+
 Pyrkimys TFS:n käytöllä on nopeuttaa ohjelmistokehityksen syklejä ja siten se on tyypillisesti käytössä ohjelmisto hankkeissa joissa käytetään Scrum, Agile tai CMMI menetelmiä. Agile voi myös sisältää Scrum menetelmän sisällään. Tätä tapaa on sovellettu mm projektissa jossa olen ollut mukana ja siten keskityn tässä kuvaamaan TFS asioita Agile menetelmän ja siinä käytetyn Scrum prosessin mukaan.
 (Microsoft-3 3.2.2017)
 
