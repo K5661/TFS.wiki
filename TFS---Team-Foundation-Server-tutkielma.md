@@ -34,6 +34,8 @@ Pyrkimys TFS:n käytöllä on nopeuttaa ohjelmistokehityksen syklejä ja siten s
 
 Kuvassa 1 esitetään TFS:ssä Agilen kanssa käytetty Scrum prosessin vaiheet. Tässä tuotte pohjautuu ”Epic” kertomuksille tuotteen toiminnasta ja ne ovat edelleen jaettuina  ominaisuuksiin (Feature). Tästä eteenpäin prosessissa tulee eteen backlog joka on käytetystä prosessista riippuvainen, joko käytetään puhtaassa Agilessa PBI (product backlog item), Agilen ja Scrum prosessin risteytyksessä käyttäjä tarinat (User stories) tai CMMI:n vaatimukset (requirements) nimityksiä. Kaikki nimitykset kuvaavat toimitettavaa asiakasarvoa ja niihin liittyvää tarvittavaa työtä. Alla olevassa kuvassa käytetään ”User stories” eli käyttäjä tarina lähetymis tapaa Agile/Scrum mallin mukaan.
 
+![Sidosryhmä kuva](https://www.lucidchart.com/publicSegments/view/d29d8f67-7f8a-4fce-8f45-c09b877b55ed/image.png)
+
 
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
