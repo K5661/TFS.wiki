@@ -55,6 +55,7 @@ Erilaisia client eli palvelimen asiakas sovelluksia eri käyttötarpeisiin on ol
 
 
 Edellisistä Excel ja Project tukevat kaksi suuntaista datan siirtoa eli käytännössä Project:iin voidaan laittaa aikataulutus joka sitten ladataan TFS:ään jossa tapahtuu kehittäjien statuksien päivitys ja lopuksi data saadaan takaisin Project:iin ilman että projektin vetäjän tarvitsee erikseen pyytää järjestelmää keräämään raporttia.
+
 Geograafisesta tiimien hajautumisesta johtuvaa hallinnallista ongelmaa TFS:ssä on pyritty ratkaisemaan lisäämällä Feedback Client työkalu. Kyseisellä työkalulla on mahdollista audio visuaalisesti tallentaa sovelluksen toimintaa, tehdä kuvaruudun kaappausta ja lisätä kontekstuaalista informaatiota joka voidaan lähettää kehitystiimille osoituksena ko asioista.
 
 (Microsoft-2 3.2.2017)
