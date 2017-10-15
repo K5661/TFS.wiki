@@ -1,25 +1,29 @@
-# Ominaisuus A 
-
-Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
-
- * Ominaisuuden vastuuhenkilö: Koodaaja 5
- * Status (Ehdotus/Hyväksytty/Hylätty)
+# Team Foundation Server 
 
 ## Kuvaus
 
-JALOn tulee tukea automaattista spostin lähetystä kuhunkin vaiheeseen kuuluville aktoreille. 
-Esivaatimuksena on että käyttäjä on tallentanut tai tarkistanut joka vaiheessa vaaditut sposti osoitteet.
+Team Foundation Server (TFS) sekä Visual Studio Team Services (VSTS) on Microsoftin kehittämiä tuotteita pääasiallisesti ohjelmisto kehitykseen jota voidaan käyttää seuraavissa prosesseissa:
+•	Lähde koodin hallintaan
+•	Raportointiin
+•	Vaatimusten hallintaan
+•	Projektin hallintaan
+•	Automatisointiin buildien osalta
+•	Laboratorion hallintaan 
+•	Testaus hallintaan
+•	Julkistus hallintaan
+TFS on nykyisin käytettävissä kahdella eri tavalla: paikallisasennuksella palvelimelle ja on-line tilassa eli pilvessä. Pilven käyttöä suositellaan sen mahdollistaessa päivitysten tapahtuvan automaatisesti ilman käyttäjän tarvetta huolehtia niistä. Tämä vähentää myös paikallisten administraattoreiden tarvetta koska palvelimet ohjelmistoineen ja kone saleineen toimii keskitetysti internetin takana. Keskitetyn hallinnan avulla yritykset säästävät rahaa vähentyneiden henkilöstö ja laitesali kulujen kautta.
+Pilvipalvelussa toimiva TFS jota siis kutsutaan Visual Studio Team Services (VSTS) on ollut tähän asti ainoastaan Azure palvelussa toimiva mutta viime aikoina Microsoft on avannut mahdollisuuksia pilvipalveluidensa hyödyntämiseen myös muilla kuin Azure platformillaan. Tämä muodostaa uuden mahdollisuuden koodin kehittäjille hyödyntää Microsoftin tuotteita mm Amazon Web Services (AWS) palvelussa. Tämän voisi kuvitella aiheuttavan entistä enemmän liiketoiminnan kasautumista yhteen toimijaan kuten Amazoniin. Erilaiset muutokset liiketoiminta ympäristöissä isojen yritysten osalta pitävät tosin palapelin liikenteessä, eli kaikki ei ole keskittymässä AWS:ään kuten elokuinen ilmoitus Targetilta, yhdeltä Amerikan suurimpiin kuuluvalta vähittäismyynti liikkeeltä, siirtyä pois ASW:stä johtuen Amazonin siirtymisestä retail-kauppaan Whole Foodsin oston jälkeen osoitti. Yksi potentiaalinen hyötyjä on Microsoftin Azure pilvipalvelu jossa VSTS myös sijaitsee edelleen. 
+(Microsoft-4, 3.2.2107)
+(CNBC, 31.8.2017.)
+TFS:llä koodin hallinta tapahtuu joko Microsoftin Team Foundation Version Control (TFVC) ohjelmiston tai sitten avoimen lähdekoodin Git ohjelmiston avulla. Pääasiallisesti TFS on rakennettu Microsoftin Visual Studio kehitys ympäristön yhteyteen mutta sitä voi toi käyttää muiden ohjelmisto kehitys ympäristöjen (Integrated Development environment – IDE) kanssa. TFS:llä pystytään hallitsemaan koko tuotekehityksen elinkaarta ja se tarjoaa automaatio ja monitorointi työkalun ohjelmiston kehitykseen. Sitä voidaan soveltaa myös laite raudan kehitys hankkeissa josta on tehty pilotti hankkeita mm Microsoftilla. Tuettavista kehitys vaiheista voidaan tunnistaa seuraavat vaiheet:
+•	Integraatio
+•	Testaus
+•	Julkistus
+•	Infrastruktuurin hallinta
+Pyrkimys TFS:n käytöllä on nopeuttaa ohjelmistokehityksen syklejä ja siten se on tyypillisesti käytössä ohjelmisto hankkeissa joissa käytetään Scrum, Agile tai CMMI menetelmiä. Agile voi myös sisältää Scrum menetelmän sisällään. Tätä tapaa on sovellettu mm projektissa jossa olen ollut mukana ja siten keskityn tässä kuvaamaan TFS asioita Agile menetelmän ja siinä käytetyn Scrum prosessin mukaan.
+(Microsoft-3 3.2.2017)
 
-| Automaattinen spostin lähettäminen|
-| :-------------|
-| **Actor: Oppilas**|
-| 1. JALO pystyy lähettämään automaattisesti kaikille asianomaisille spostin kun jotain talletetaan/kommentoidaan|
-| 2. Kun käyttäjä palauttaa uuden version dokumentistaan kysyy JALO automaattisesti halutaanko tämä tiedottaa muille spostilla? |
-| 3. JALO tarjoaa käyttäjälle kysymyksen "Haluatko lähettää muille spostin muutoksesta?" sekä KYLLÄ / EI painikkeet|
-| 4. Painamalla "KYLLÄ" JALO tallentaa dokumentin sekä lähettää spostit asianosaisille|
-| 5. Painamalla "EI" JALO tallentaa dokumentin mutta ei lähetä sposteja kenellekään|
-| 6. JALO palaa samaan tilaan jossa oltiin ennen toiminteen käynnistämistä |
-
+Kuvassa 1 esitetään TFS:ssä Agilen kanssa käytetty Scrum prosessin vaiheet. Tässä tuotte pohjautuu ”Epic” kertomuksille tuotteen toiminnasta ja ne ovat edelleen jaettuina  ominaisuuksiin (Feature). Tästä eteenpäin prosessissa tulee eteen backlog joka on käytetystä prosessista riippuvainen, joko käytetään puhtaassa Agilessa PBI (product backlog item), Agilen ja Scrum prosessin risteytyksessä käyttäjä tarinat (User stories) tai CMMI:n vaatimukset (requirements) nimityksiä. Kaikki nimitykset kuvaavat toimitettavaa asiakasarvoa ja niihin liittyvää tarvittavaa työtä. Alla olevassa kuvassa käytetään ”User stories” eli käyttäjä tarina lähetymis tapaa Agile/Scrum mallin mukaan.
 
 
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
