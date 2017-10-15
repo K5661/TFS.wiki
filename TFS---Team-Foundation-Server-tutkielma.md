@@ -37,18 +37,26 @@ Kuvassa 1 esitetään TFS:ssä Agilen kanssa käytetty Scrum prosessin vaiheet. 
 ![Kuva 1 - Agile ja Scrum prosessi TFS:ssä](https://www.lucidchart.com/publicSegments/view/20138b01-8c5d-43b6-81fa-979359e9f8c0/image.png)
 
 (Microsoft-1 3.2.2017)
+
 TFS rakentuu siten skaalattavalle monikerros arkkitehtuurille, jossa primäärinen struktuuri koostuu sovellus kerroksesta joka hoitaa prosessi logiikan ja myös Microsoftin Team Web Access (TWA) löytyy tästä kerroksesta. TWA on menetelmä jonka avulla mm Azuren käyttäjät voivat ottaa TFS:n käyttöönsä kuten tässä harjoituksessa tehdään. Data- ja sovellus kerrokset voivat olla samalla koneella, datan tallentamiseen käytetään tietokanta sovelluksia kuten Microsoft SQL Server. TFS:n data voidaan jakaa myös geograafisesti laajalle, sen mahdollistaa Project Collection kerros. Kyseisessä kerroksessa sijaitsevat Team Project palvelimet joissa toimivat SQL tietokannat voivat sijaita eri puolilla maailmaa. 
+
 Raportointi TFS sovelluksesta tapahtuu kasaamalla kaikista palvelimista data yhteen varasto tietokantaan (Data Warehouse) joka tasaa datan analysointia ja raportointia varten Analysis Services toiminnolle. 
+
 TFS voidaan myös integroida SharePoint palvelin farmille. Data warehouse tai Analysis Service raportoinnin vahvistamiseksi voidaan käyttää SQL Server Reporting työkalua. Mikäli tarvitaan enterprise tason projekti suunnittelua on TFS integroitavissa Microsoft Project Serverin kanssa joka mahdolistaa enterprise tason tuoteportfolio- ja resurssihallinnan sekä projektin seurannan.
+
 Client rajapintojen kannalta TFS tarjoaa Java SDK:n sekä .NET Framework SDK:n. Niiden lisäksi TFS pystyy kommunikoimaan lähes minkä tahansa työkalun kanssa joka pystyy kutsumaan web service palveluja. Käyttäjä voi myös tilata TFS:ltä järjestelmähälytykset jotka lähetetään mikäli esimerkiksi tehtävää (work item) muutetaan tai build valmistuu. Hälytysten muotoa ja määrää voi kehitys tiimi itse hallita ja tehdä päätökset millaiset hälytykset rakennetaan. Hälytyksille voidaan rakentaa myös liiketoimintaan liittyviä sääntöjä tai muita skenaarioiden mukaisia liipaisevia hälytyksiä.
 Erilaisia client eli palvelimen asiakas sovelluksia eri käyttötarpeisiin on olemassa mm seuraavat:
--	Microsoft Excel
--	Microsoft Project
--	Microsoft PowerPoint
--	Visual Studio
--	Microsoft Test Manager
+
+* Microsoft Excel
+* Microsoft Project
+* Microsoft PowerPoint
+* Visual Studio
+* Microsoft Test Manager
+
+
 Edellisistä Excel ja Project tukevat kaksi suuntaista datan siirtoa eli käytännössä Project:iin voidaan laittaa aikataulutus joka sitten ladataan TFS:ään jossa tapahtuu kehittäjien statuksien päivitys ja lopuksi data saadaan takaisin Project:iin ilman että projektin vetäjän tarvitsee erikseen pyytää järjestelmää keräämään raporttia.
 Geograafisesta tiimien hajautumisesta johtuvaa hallinnallista ongelmaa TFS:ssä on pyritty ratkaisemaan lisäämällä Feedback Client työkalu. Kyseisellä työkalulla on mahdollista audio visuaalisesti tallentaa sovelluksen toimintaa, tehdä kuvaruudun kaappausta ja lisätä kontekstuaalista informaatiota joka voidaan lähettää kehitystiimille osoituksena ko asioista.
+
 (Microsoft-2 3.2.2017)
 (TechTarget N.d.)
 
