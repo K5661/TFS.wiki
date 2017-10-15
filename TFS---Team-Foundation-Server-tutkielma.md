@@ -3,14 +3,16 @@
 ## 1.1 Team Foundation Serverin perusteet
 
 Team Foundation Server (TFS) sekä Visual Studio Team Services (VSTS) on Microsoftin kehittämiä tuotteita pääasiallisesti ohjelmisto kehitykseen jota voidaan käyttää seuraavissa prosesseissa:
-•	Lähde koodin hallintaan
-•	Raportointiin
-•	Vaatimusten hallintaan
-•	Projektin hallintaan
-•	Automatisointiin buildien osalta
-•	Laboratorion hallintaan 
-•	Testaus hallintaan
-•	Julkistus hallintaan
+
+* Lähdekoodin hallintaan
+* Raportointiin
+* Vaatimusten hallintaan
+* Automatisointiin buildien osalta
+* Laboratorion hallintaan 
+* Testaus hallintaan
+* Julkistus hallintaan
+
+
 TFS on nykyisin käytettävissä kahdella eri tavalla: paikallisasennuksella palvelimelle ja on-line tilassa eli pilvessä. Pilven käyttöä suositellaan sen mahdollistaessa päivitysten tapahtuvan automaatisesti ilman käyttäjän tarvetta huolehtia niistä. Tämä vähentää myös paikallisten administraattoreiden tarvetta koska palvelimet ohjelmistoineen ja kone saleineen toimii keskitetysti internetin takana. Keskitetyn hallinnan avulla yritykset säästävät rahaa vähentyneiden henkilöstö ja laitesali kulujen kautta.
 Pilvipalvelussa toimiva TFS jota siis kutsutaan Visual Studio Team Services (VSTS) on ollut tähän asti ainoastaan Azure palvelussa toimiva mutta viime aikoina Microsoft on avannut mahdollisuuksia pilvipalveluidensa hyödyntämiseen myös muilla kuin Azure platformillaan. Tämä muodostaa uuden mahdollisuuden koodin kehittäjille hyödyntää Microsoftin tuotteita mm Amazon Web Services (AWS) palvelussa. Tämän voisi kuvitella aiheuttavan entistä enemmän liiketoiminnan kasautumista yhteen toimijaan kuten Amazoniin. Erilaiset muutokset liiketoiminta ympäristöissä isojen yritysten osalta pitävät tosin palapelin liikenteessä, eli kaikki ei ole keskittymässä AWS:ään kuten elokuinen ilmoitus Targetilta, yhdeltä Amerikan suurimpiin kuuluvalta vähittäismyynti liikkeeltä, siirtyä pois ASW:stä johtuen Amazonin siirtymisestä retail-kauppaan Whole Foodsin oston jälkeen osoitti. Yksi potentiaalinen hyötyjä on Microsoftin Azure pilvipalvelu jossa VSTS myös sijaitsee edelleen. 
 (Microsoft-4, 3.2.2107)
