@@ -36,6 +36,9 @@ Kuvassa 1 esitetään TFS:ssä Agilen kanssa käytetty Scrum prosessin vaiheet. 
 
 ![Sidosryhmä kuva](https://www.lucidchart.com/publicSegments/view/d29d8f67-7f8a-4fce-8f45-c09b877b55ed/image.png)
 
+![Kuva 1 - Agile ja Scrum prosessi TFS:ssä](https://www.lucidchart.com/publicSegments/view/bf16859c-878c-4bde-ba17-e156cf9cfded/image.png)
+
+https://www.lucidchart.com/publicSegments/view/bf16859c-878c-4bde-ba17-e156cf9cfded/image.png
 
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
