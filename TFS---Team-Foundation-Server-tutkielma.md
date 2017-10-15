@@ -128,30 +128,49 @@ Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuo
 
 
 LÄHTEET
+
 TechTarget N.d. Visual Studio Team System, Viitattu 12.10.2017
+
 http://searchwindevelopment.techtarget.com/definition/Visual-Studio-Team-System
 
+
 Microsoft-1 03.02.2017. Visual Studio, Choose a process, Viitattu 12.10.2017
+
 https://docs.microsoft.com/en-us/vsts/work/work-items/guidance/choose-process
 
+
 Microsoft-2, Tools and clients that connect to VSTS and TFS 3.2.2017. Viitattu 12.10.2017
+
 https://docs.microsoft.com/en-us/vsts/user-guide/tools
 
+
 Microsoft-3, Key concepts for working with VSTS and TFS 3.2.2017. Viitattu 12.10.2017
+
 https://docs.microsoft.com/en-us/vsts/user-guide/concepts?toc=/vsts/user-guide/toc.json&bc=/vsts/user-guide/breadcrumb/toc.json
 
+
 Microsoft-4 About VSTS and Team Foundation Server 3.2.2017. Viitattu 12.10.2017
+
 https://docs.microsoft.com/en-us/vsts/user-guide/about-vsts-tfs?toc=/vsts/user-guide/toc.json&bc=/vsts/user-guide/breadcrumb/toc.json
 
+
 CNBC, 31.8.2017. Microsoft just made it easier for programmers to use archrival Amazon’s cloud, Viitattu 13.10.2017
+
 https://www.cnbc.com/2017/08/31/microsoft-launches-aws-integrations-for-team-foundation-server-vsts.html
 
+
 Microsoft 05.04.2017. VSTS – Scrum process work item types and work flow, Viitattu 13.10.2017. 
+
 https://docs.microsoft.com/en-us/vsts/work/work-items/guidance/scrum-process-workflow?toc=/vsts/work/work-items/toc.json&bc=/vsts/work/breadcrumb/toc.json
 
+
 Youtube 05.02.2015. TFS 2013 Tutorial: 40 – How to create Test Case Plan using TFS 2013 Web Access, Viitattu 13.10.2017
+
 https://www.youtube.com/watch?v=a52j8exXzMM
+
+
 Youtube 05.02.2015. TFS 2013 Tutorial: 42 – How to create requirement work item using TFS 2013 Web Access, Viitattu 13.10.2017
+
 https://www.youtube.com/watch?v=xUfyeV88lJY
 
 
