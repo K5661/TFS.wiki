@@ -98,7 +98,7 @@ Linkkeihin voi kytkeä esimerkiksi SharePoint kannassa olevan kohdan ohjeeksi te
 
 Uusien testi tapausten luomisen lisäksi on mahdollista linkittää jo olemassa olevat testitapaukset. Kun testi tapaus on valmin suljetaan ja talletetaan se save and close -vaihtoehdolla oikeasta yläkulmasta. Huomaa että ko optio ei aktivoidu ennenkuin testi tapauksella on nimi.
 
-Luodaan muutama uusi testi tapaus tälle kyseiselle vaatimukselle. Sen jälkeen testi voidaan ajaa aktivoimalla ko testitapaus, painamalla hiirellä oikean nappulan kautta ”Run” optio. Testi avaa uuden ikkunan johon voi askel-askeleelta kirjoittaa meneekö testi oikein vai ei.
+Luodaan muutama uusi testi tapaus tälle kyseiselle vaatimukselle. Sen jälkeen testi voidaan ajaa aktivoimalla ko testitapaus, painamalla hiirellä oikean nappulan kautta ”Run” optio. Testi avaa uuden ikkunan johon voi askel-askeleelta raportoida testin suoritus vaiheet sekä valita pass tai fail valinnoista kussakin askeleessa.
 
 Askel-askeleelta raportoinnin aikana merkitän kuhunkin kohtaan onko testi pass vai fail. Tarpeen vaatiessa voidaan vikaantuneeseen kohtaan merkitä lyhyt selostus sekä bugi raportti. TFS/VSTS avaa valmiin bugi raportti pohjan jossa näkyy askel-askeleelta testi sekvenssi sekä paikka jossa virhe tulee. Test suite tasolla näkyy kyseinen testi tapaus joka ei mennyt läpi punaisella vikaantumis rastilla varustettuna.
 
