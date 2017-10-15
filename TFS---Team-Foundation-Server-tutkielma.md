@@ -124,7 +124,8 @@ Pilven kannalta TFS/VSTS pystyy paremmin tukemaan isoja organisaatioita johtuen 
 
 Notkeiden (Agile) kehitysmenetelmien osalta TFS/VSTS nojaa selkeämmin tukemaan käyttäjiä kuin TestLink. Erot Agile/Scrum/CMMI prosessien osalta on paremmin pystytty ottamaan huomioon TFS/VSTS:ssä. Palvelua on mukautettu niin että kun valitaan käytetty prosessi taipuu työkalu siihen paremmin. TestLinkissä tulee ohjata itse kehittämällä testi tapaukset ja luonalla ne kantaan toimintaa siihen suuntaan joka prosessin kannalta on valittu.
 
-Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuotteen testauksen pohjautuen olemassa oleviin vaatimuksiin. TestLink vaatii nyt ja todennäköisesti jatkossakin suhteessa enemmän käsityötä ja räätälöintiä jotta sen avulla saa talletettua testitapaukset sekä tehtyä haluamansa raportit. TFS/VSTS puolestaan jatkaa integoritumistaan yleisiin Microsoft Office työkaluihin tehden siitä niin suunnittelun kuin aikataulutuksen kannalta helpomman käyttää. Molempiin joutuu opiskelemaan järjestelmän käytön, tietokanta sovellukset ja palvelut ovat ainakin toistaiseksi eroavia tyypillisten sovellusten käyttöliittymistä ja etenkin käyttölogiikasta.
+Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuotteen testauksen pohjautuen olemassa oleviin vaatimuksiin. TestLink vaatii nyt ja todennäköisesti jatkossakin suhteessa enemmän käsityötä ja räätälöintiä jotta sen avulla saa talletettua testitapaukset sekä tehtyä haluamansa raportit. TFS/VSTS puolestaan jatkaa integoritumistaan yleisiin Microsoft Office työkaluihin tehden siitä niin suunnittelun kuin aikataulutuksen kannalta helpomman käyttää. Molempiin joutuu opiskelemaan järjestelmän käytön, tietokanta sovellukset ja palvelut ovat ainakin toistaiseksi eroavia tyypillisten sovellusten käyttöliittymistä ja etenkin käyttö logiikasta.
+
 
 
 LÄHTEET
