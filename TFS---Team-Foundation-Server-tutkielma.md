@@ -1,6 +1,6 @@
 # Team Foundation Server 
 
-## Kuvaus
+## 1.1 Team Foundation Serverin perusteet
 
 Team Foundation Server (TFS) sekä Visual Studio Team Services (VSTS) on Microsoftin kehittämiä tuotteita pääasiallisesti ohjelmisto kehitykseen jota voidaan käyttää seuraavissa prosesseissa:
 •	Lähde koodin hallintaan
