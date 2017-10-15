@@ -62,6 +62,11 @@ Geograafisesta tiimien hajautumisesta johtuvaa hallinnallista ongelmaa TFS:ssä 
 (TechTarget N.d.)
 
 
+## 1.2 TFS testaus suunnittelu
+
+
+
+
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
