@@ -134,8 +134,7 @@ Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuo
 
 
 
-
-LÄHTEET
+**LÄHTEET**
 
 TechTarget N.d. Visual Studio Team System, Viitattu 12.10.2017
 
