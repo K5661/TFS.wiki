@@ -129,9 +129,9 @@ Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuo
 
 ## 1.4 TFS tutkielma video
 
-Linkki
+[TFS tutkielma video](https://youtu.be/aPg1yhwZPcw )
 
- https://youtu.be/aPg1yhwZPcw 
+
 
 LÄHTEET
 
