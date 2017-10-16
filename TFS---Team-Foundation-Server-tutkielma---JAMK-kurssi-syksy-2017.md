@@ -127,6 +127,11 @@ Notkeiden (Agile) kehitysmenetelmien osalta TFS/VSTS nojaa selkeämmin tukemaan 
 Yhteenvetona todettakoon että molemmilla palveluilla pystyy suunnittelemaan tuotteen testauksen pohjautuen olemassa oleviin vaatimuksiin. TestLink vaatii nyt ja todennäköisesti jatkossakin suhteessa enemmän käsityötä ja räätälöintiä jotta sen avulla saa talletettua testitapaukset sekä tehtyä haluamansa raportit. TFS/VSTS puolestaan jatkaa integoritumistaan yleisiin Microsoft Office työkaluihin tehden siitä niin suunnittelun kuin aikataulutuksen kannalta helpomman käyttää. Molempiin joutuu opiskelemaan järjestelmän käytön, tietokanta sovellukset ja palvelut ovat ainakin toistaiseksi eroavia tyypillisten sovellusten käyttöliittymistä ja etenkin käyttö logiikasta.
 
 
+## 1.4 TFS tutkielma video
+
+Linkki
+
+ https://youtu.be/aPg1yhwZPcw 
 
 LÄHTEET
 
